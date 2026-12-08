@@ -8,6 +8,7 @@ import About from "./components/About/About.jsx";
 import HowItWorks from "./components/HowItWorks/HowItWorks.jsx";
 import Portfolio from "./components/Portfolio/Portfolio.jsx";
 import Contact from "./components/Contact/Contact.jsx";
+import FAQ from "./components/FAQ/FAQ";
 import Footer from "./components/Footer/Footer.jsx";
 
 export default function App() {
@@ -32,6 +33,7 @@ export default function App() {
         <About />
         <HowItWorks />
         <Portfolio />
+        <FAQ />
         <Contact />
       </main>
 
