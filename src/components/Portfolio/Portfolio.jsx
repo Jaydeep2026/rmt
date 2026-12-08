@@ -4,11 +4,23 @@ import "./Portfolio.css";
 
 const WORK = [
   {
+    id: "JasOne Securities",
+    name: "JasOne Securities",
+    category: "Financial Services & Stockbroking",
+    type: "Multipage",
+    latest: true,
+    description:
+      "Redeveloped the client's existing website using the RMT framework, incorporating an accessibility option to address SEBI requirements and improve website accessibility for visitors.",
+    featuredImage: "/images/portfolio/jospl.jpg",
+    modalImage: "/images/portfolio/jospl.jpg",
+    url: "https://www.jospl.com/",
+  },
+  
+  {
     id: "eco-laboratories",
     name: "Ecological Laboratories",
     category: "Testing & Laboratories",
     type: "Multipage",
-    latest: true,
     description:
       "A professional website presenting the company's consumer product testing services, laboratory capabilities and industry expertise.",
     featuredImage: "/images/portfolio/ecolabindia.jpg",
@@ -103,17 +115,7 @@ const WORK = [
     modalImage: "/images/portfolio/hotelzillioninternational.jpg",
     url: "https://hotelzillioninternational.com/",
   },
-  {
-    id: "JasOne Securities",
-    name: "JasOne Securities",
-    category: "Financial Services & Stockbroking",
-    type: "Multipage",
-    description:
-      "Redeveloped the client's existing website using the RMT framework, incorporating an accessibility option to address SEBI requirements and improve website accessibility for visitors.",
-    featuredImage: "/images/portfolio/jospl.jpg",
-    modalImage: "/images/portfolio/jospl.jpg",
-    url: "https://www.jospl.com/",
-  },
+  
 ];
 
 const ArrowIcon = () => (
